@@ -1,0 +1,12 @@
+POST /chat HTTP/1.1
+Host: localhost:3000
+Content-Type: application/json
+
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "Create a python file where are 4 functions, add, subtract, multiply and divide that receives two numbers as parameters and returns the result."
+    }
+  ]
+}
